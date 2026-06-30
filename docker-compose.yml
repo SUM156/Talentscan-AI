@@ -1,0 +1,29 @@
+# Runs TWO containers from the same image:
+#   1. "app" -> the Streamlit UI on port 8501
+#   2. "api" -> the FastAPI REST API on port 8000
+# Both share the same data/ and logs/ folders via volume mounts, so resumes
+# saved through one are visible to the other.
+
+version: "3.9"
+
+services:
+  app:
+    build: .
+    container_name: talentscan-app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped
+
+  api:
+    build: .
+    container_name: talentscan-api
+    command: uvicorn src.api:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped

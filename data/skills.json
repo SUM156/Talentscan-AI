@@ -1,0 +1,9 @@
+{
+  "Programming Languages": ["python", "java", "javascript", "typescript", "c++", "c#", "go", "rust", "php", "ruby", "kotlin", "swift"],
+  "Web Development": ["react", "angular", "vue", "django", "flask", "fastapi", "node.js", "express", "html", "css", "next.js"],
+  "Data Science & AI": ["pandas", "numpy", "tensorflow", "pytorch", "scikit-learn", "keras", "nlp", "machine learning", "deep learning", "opencv"],
+  "Cloud & DevOps": ["aws", "azure", "gcp", "docker", "kubernetes", "terraform", "jenkins", "ci/cd", "ansible"],
+  "Databases": ["sql", "mysql", "postgresql", "mongodb", "redis", "sqlite", "elasticsearch", "oracle"],
+  "Soft Skills": ["leadership", "communication", "teamwork", "problem solving", "time management", "adaptability"],
+  "Project Management": ["agile", "scrum", "kanban", "jira", "project management"]
+}
